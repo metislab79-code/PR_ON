@@ -1,0 +1,8 @@
+{
+  "name": "PR-Media",
+  "description": "사업이나 축제 정보를 넣으면 고품질 홍보 프롬프트가 완성되는 실습형 AI 코치",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
